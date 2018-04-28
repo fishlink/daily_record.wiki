@@ -22,7 +22,7 @@ sudo yum install gitlab-ce-8.8.4-ce.0.el6 #(安装指定版本)
 添加nginx['enable'] = false //禁用内置nginx
 web_server['external_users']前的注释并设置值为['www'] //我本地环境为lnmp，所以填写为www
 gitlab_workhorse['listen_network'] = "tcp"
-gitlab_workhorse['listen_addr'] = "127.0.0.1:8090"//此处ip与端口在nginx中要用到
+gitlab_workhorse['listen_addr'] = "127.0.0.1:8090"//此处ip与端口在nginx中要用到（这点尤为重要，与gitlab.conf的proxy_pass要一至）
 ### 添加git_data_dirs({ "default" => { "path" => "/home/gitlab/git-data" } }) //修改gitlab默认的文件存储位置，gitlab默认的位置是：/var/opt/gitlab/git-data
 ### 以上修改后要执行
 gitlab-ctl reconfigure
