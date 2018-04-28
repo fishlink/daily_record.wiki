@@ -57,5 +57,11 @@ gitlab-ctl start
 在浏览器里输入：gitlab.vgt.com，出现了熟悉的界面。
 （至此已经安装配置好了两台服务器，一台局域网的，一台阿里云的，不过都是debian8。本文使用的是gitlab-ce，gitlab-ee也适用，因为刚开始没注意直接从官网复制命令安装了ee版）
 
+### 注意事项
+gitlab.rb配置文件中的lister_addr要与nginx.conf中的proxy_pass保持一致，除了http://
+gitlab.rb配置文件中的external_url要与nginx.conf中的server_name保持一致，除了http://
+gitlab.rb配置文件中的external_users要与nginx用户保持一致，debian中默认为www-data,lnmp默认为www,centos默认为nginx
+配置iptables开放相应端口
+
 原文章出处：https://jingyan.baidu.com/article/f25ef254a773bb482c1b82fa.html
 参考文章：https://www.linuxidc.com/Linux/2017-12/149766.htm
