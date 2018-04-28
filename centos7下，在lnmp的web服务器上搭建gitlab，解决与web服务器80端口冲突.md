@@ -58,3 +58,4 @@ gitlab-ctl start
 （至此已经安装配置好了两台服务器，一台局域网的，一台阿里云的，不过都是debian8。本文使用的是gitlab-ce，gitlab-ee也适用，因为刚开始没注意直接从官网复制命令安装了ee版）
 
 原文章出处：https://jingyan.baidu.com/article/f25ef254a773bb482c1b82fa.html
+参考文章：https://www.linuxidc.com/Linux/2017-12/149766.htm
